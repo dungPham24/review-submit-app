@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/review-submit-app/static/css/main.a7d2a2a3.css",
+    "main.js": "/review-submit-app/static/js/main.9b145097.js",
+    "static/js/453.b72b36d6.chunk.js": "/review-submit-app/static/js/453.b72b36d6.chunk.js",
+    "index.html": "/review-submit-app/index.html",
+    "main.a7d2a2a3.css.map": "/review-submit-app/static/css/main.a7d2a2a3.css.map",
+    "main.9b145097.js.map": "/review-submit-app/static/js/main.9b145097.js.map",
+    "453.b72b36d6.chunk.js.map": "/review-submit-app/static/js/453.b72b36d6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a7d2a2a3.css",
+    "static/js/main.9b145097.js"
+  ]
+}
